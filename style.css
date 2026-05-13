@@ -1,0 +1,348 @@
+/* font awesome cdn link */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css');
+
+/* google font link */
+@import url('https://fonts.googleapis.com/css2?family=Assistant:wght@200;300;400;500;600;700&display=swap');
+
+:root {
+    --main-color: rgb(123, 188, 214);
+    --white: #fff;
+    --light-color: rgb(119, 119, 119);
+    --light-bg: #eee;
+    --black: black;
+    --pink: thistle;
+    --border: .1rem solid black;
+    --box-shadow: 10px 10px 10px 10px var(--light-bg);
+}
+
+/* FIXED: Safer CSS Reset */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    outline: none;
+}
+
+body {
+    font-family: 'Assistant', sans-serif;
+    background-color: var(--white);
+}
+
+/* login page */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    padding: 2rem 3rem;
+}
+
+.logo i {
+    font-size: 1.4rem;
+    padding-right: .3rem;
+    color: var(--main-color);
+}
+
+.logo a {
+    text-decoration: none;
+    font-size: 1.35rem;
+    color: var(--light-color);
+}
+
+.header .btn-group {
+    display: flex;
+    align-items: center;
+}
+
+.header .btn {
+    background-color: var(--main-color);
+    padding: .5rem 1rem;
+    border-radius: .5rem;
+    margin: 2rem 1rem 2rem 3rem;
+}
+
+.header .btn a {
+    color: white;
+    text-decoration: none;
+}
+
+.header .btn:hover {
+    background-color: black;
+}
+
+/* registration and login page */
+.outer {
+    min-height: 80vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap; /* Helps if screen gets too small */
+}
+
+.image img {
+    border-radius: 50%;
+    object-fit: contain;
+    height: 400px;
+    width: 400px;
+}
+
+.wrapper {
+    /* Make sure log.jpeg is actually in your images folder! */
+    background: url('images/log.jpeg') no-repeat;
+    background-blend-mode: color;
+    background-size: cover;
+    background-color: rgba(255, 255, 255, .2);
+    width: 380px;
+    color: var(--black);
+    border-radius: .5rem;
+    padding: 30px 40px;
+    border: 2px solid rgba(255, 255, 255, .2);
+    backdrop-filter: blur(5px);
+}
+
+.wrapper h1 {
+    font-size: 2rem;
+    text-align: center;
+}
+
+.wrapper .input-box {
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 1.8rem 0;
+}
+
+.input-box input {
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 40px;
+    font-size: 16px;
+    color: var(--black);
+    padding: 20px 45px 20px 20px;
+}
+
+.input-box input::placeholder {
+    color: var(--black);
+    font-size: 1.05rem;
+}
+
+.input-box i {
+    position: absolute;
+    left: 88%;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.wrapper .remember-forgot {
+    display: flex;
+    justify-content: space-between;
+    font-size: 15px;
+    margin: -15px 0 15px;
+}
+
+.remember-forgot label input {
+    accent-color: var(--black);
+    margin-right: 3px;
+}
+
+.remember-forgot a {
+    color: var(--black);
+    text-decoration: none;
+}
+
+.remember-forgot a:hover {
+    text-decoration: underline;
+}
+
+.wrapper .btn {
+    width: 100%;
+    height: 45px;
+    background-color: var(--light-bg);
+    border-radius: 45px;
+    border: none;
+    font-weight: 700;
+    font-size: .9rem;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+    transition: 0.3s;
+}
+
+.wrapper .btn:hover {
+    background-color: var(--main-color);
+    color: white;
+}
+
+.wrapper .register-link {
+    margin: 20px 0 15px;
+    font-size: 1.03rem;
+    text-align: center;
+}
+
+.register-link p a {
+    color: var(--black);
+    text-decoration: none;
+    font-weight: 700;
+    margin-left: 4px;
+}
+
+.register-link p a:hover {
+    text-decoration: underline;
+}
+
+/* employee page */
+.success {
+    background-color: #ddffdd;
+    text-align: center;
+    font-size: 1.2rem;
+    text-transform: capitalize;
+    padding: .8rem;
+    margin: .5rem;
+    border-radius: 5px;
+}
+
+.leave {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.leave .box {
+    height: 70px;
+    width: 200px;
+    background-color: #e2e1e1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: .5rem;
+    font-weight: 600;
+}
+
+.history {
+    text-align: center;
+    margin: 2rem 0;
+}
+
+.table {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 1rem;
+    text-align: center;
+    overflow-x: auto; /* Helps tables scroll on mobile instead of breaking the page */
+}
+
+.padding {
+    padding: 0 1rem;
+}
+
+/* FIXED: Added border-collapse for cleaner tables */
+.table table {
+    background-color: #eee;
+    padding: 2rem 0;
+    border-radius: .5rem;
+    text-align: center;
+    border-collapse: collapse; 
+}
+
+.table table th {
+    padding: 1rem;
+    font-size: 1.1rem;
+    border-bottom: var(--border);
+}
+
+.table table td {
+    padding: 0.8rem 1rem;
+}
+
+.table table td a {
+    color: grey;
+    text-decoration: none;
+}
+
+.table table td a:hover {
+    text-decoration: underline;
+}
+
+/* apply and mapply page */
+.notsuccess {
+    background-color: #ffdddd;
+    text-align: center;
+    font-size: 1.2rem;
+    text-transform: capitalize;
+    padding: .8rem;
+    margin: .5rem;
+    border-radius: 5px;
+}
+
+.apply .apply-form {
+    padding: 2rem 3.5rem;
+    background: var(--light-bg);
+    border-radius: 10px;
+    margin: 0 2rem;
+}
+
+.apply .apply-form .flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.apply .apply-form .flex .inputBox {
+    flex: 1 1 20rem;
+    text-transform: capitalize;
+}
+
+.apply .apply-form .flex .inputBox input {
+    width: 100%;
+    padding: .65rem 10px; /* Added 10px padding so text doesn't touch the edge */
+    font-size: 1.2rem;
+    text-transform: none;
+    border: var(--border);
+    border-radius: 5px;
+}
+
+.apply .apply-form .flex .inputBox input:focus {
+    background: black;
+    color: white;
+}
+
+.apply .apply-form .flex .inputBox input:focus::placeholder {
+    color: lightgrey;
+}
+
+.apply .apply-form .flex .inputBox span {
+    font-size: 1.2rem;
+    color: grey;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.apply .btn {
+    padding: .8rem 1.5rem;
+    margin: 2rem 0 1rem;
+    background: black;
+    color: white;
+    text-transform: capitalize;
+    font-size: 1.1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.apply .btn:hover {
+    background-color: var(--main-color);
+}
+
+/* mapprove page */
+.pending {
+    text-align: center;
+}
+
+.margin-top {
+    margin-top: 2rem;
+}
